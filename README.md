@@ -4,6 +4,10 @@
 **Forza Motorsport 5** (`Forza_1.0.0.20_x64`) için hazırlanmış kapsamlı Türkçe yerelleştirme paketi.  
 Oyun içi tüm menüler, sürüş yardımları, kariyer, modifiye, ince ayar (tuning) rehberleri, 48 otomobil üreticisinin tarihçesi ve 49 Top Gear / Digital Stig / kariyer video altyazısı Türkçeleştirilmiştir.
 
+<img width="1917" height="1078" alt="Ekran görüntüsü 2026-12-20 203043" src="https://github.com/user-attachments/assets/3624ba9b-d546-4c7b-b02b-e2cf5dff73aa" />
+<img width="1917" height="1078" alt="Ekran görüntüsü 2026-12-20 203123" src="https://github.com/user-attachments/assets/95239c21-d114-4710-939e-c2b8165a4bd9" />
+
+
 ## Öne Çıkan Özellikler
 
 - **Tam Kapsamlı Çeviri:** 92 `.str` dil dosyası (hem `EN.zip` hem `GB.zip`) — menüler, HUD, kariyer, pistler, modifiye, ince ayar rehberleri, rozet/unvanlar, çok oyunculu lobi, vitrin, açık artırma ve tasarım (livery) editörü.
